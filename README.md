@@ -1,10 +1,7 @@
 # Saydalyti Privacy Policy
 
-Public bilingual privacy policy page for the Saydalyti mobile application.
+Bilingual (Arabic / English) privacy policy page for the Saydalyti mobile application.
 
-The published page is intended to be:
+🌐 **Live page:** [kingslayer3x.github.io/saydalyti-privacy](https://kingslayer3x.github.io/saydalyti-privacy/)
 
-https://kingslayer3x.github.io/saydalyti-privacy/
-
-Enable GitHub Pages for this repository from Settings -> Pages, using the
-main branch and the repository root (/).
+The page is published with GitHub Pages from the `main` branch (repository root) and is a single static `index.html`.
